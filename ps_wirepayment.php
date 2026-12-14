@@ -51,7 +51,7 @@ class Ps_Wirepayment extends PaymentModule
         $this->version = '3.0.0';
         $this->ps_versions_compliancy = ['min' => '8.2.0', 'max' => _PS_VERSION_];
         $this->author = 'PrestaShop';
-        $this->controllers = ['payment', 'validation'];
+        $this->controllers = ['validation'];
         $this->is_eu_compatible = 1;
 
         $this->currencies = true;
